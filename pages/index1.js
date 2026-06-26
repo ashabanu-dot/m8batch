@@ -21,7 +21,7 @@ async launch(url){
 async enterdetails(username,password){
     await this.login.click()
     let ran=random()
-    await this.username.fill(username+ran)
+    await this.username.fill(username)
     await this.password.fill(password)
     await this.btn.click()
    
